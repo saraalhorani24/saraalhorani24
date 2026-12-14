@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Sara 👋
 
-<!--
-**saraalhorani24/saraalhorani24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Full-Stack Developer | React.js & NestJS
 
-Here are some ideas to get you started:
+I'm a graduate of Information Technology Engineering, specializing in Artificial Intelligence, with hands-on experience in developing web applications and RESTful APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have a background in Artificial Intelligence and Data Science, alongside my interest in building practical software solutions.
+
+### Tech Stack
+
+- **Frontend:** React.js, TypeScript, JavaScript, HTML5, CSS3
+- **Backend:** NestJS, Node.js, Express.js
+- **Databases:** PostgreSQL, MongoDB, MySQL
+- **ORM & ODM:** Prisma, Mongoose
+- **AI & Data Science:** Python, Pandas, NumPy, Machine Learning
+- **Tools:** Git, GitHub, Postman
+
+### Featured Projects
+
+- **3Laf Pro:** Agricultural Trading Marketplace
+- **Bus Booking System:** Bus Reservation Platform
+- **Ascend English Academy:** Management System
+- **Warehouse & Inventory Management System**
+
+### Connect with Me
+
+- LinkedIn: www.linkedin.com/in/sara-alhourani-ai
+- Email:sara.hourani2023@gmail.com
